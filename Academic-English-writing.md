@@ -1,9 +1,6 @@
 Academic English writing
-<
-https://learnenglish.britishcouncil.org/writing/pre-intermediate-a2-writing
->
 <br>
-1: 
+1: https://learnenglish.britishcouncil.org/writing/pre-intermediate-a2-writing
 <br>
 2:
 <br>

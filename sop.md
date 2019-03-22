@@ -5,8 +5,7 @@ sop
 2: https://www.lagunapueblo-nsn.gov/uploads/files/IT%20SOP%20July%202013.pdf 
 <br>
 3: https://www.bizmanualz.com/business-procedures/it-procedures/it-systems-administration-procedure
-
 <br>
-4: 
+4: system admin sop . linux 
 <br>
 5: 

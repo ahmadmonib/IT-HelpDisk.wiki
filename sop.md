@@ -8,5 +8,6 @@ sop
 <br>
 4: system admin sop . linux 
 <br>
-5: https://www.computerweekly.com/tip/System-administrator-guide-to-the-contra-admin-approach 
+5: https://www.computerweekly.com/tip/System-administrator-guide-to-the-contra-admin-approach
 <br>
+6: http://www.loc.gov/static/portals/about/doing-business-with-the-library/documents/Systems_Administration_Manual_Template.doc

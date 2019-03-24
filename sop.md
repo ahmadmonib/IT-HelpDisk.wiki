@@ -22,4 +22,9 @@ sop
 <br> 
 11: https://www.process.st/sop-templates/
 <br>
-12: 
+***
+http://www.iwar.org.uk/comsec/resources/fasp/pbs-securityhandbook.doc
+<br> 
+12: https://doit.maryland.gov/SDLC/Documents/sys_admin_man.doc
+<br>
+13: 

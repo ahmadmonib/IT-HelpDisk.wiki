@@ -16,4 +16,6 @@ sop
 <br>
 8:https://www.bizmanualz.com/business-procedures/it-procedures/it-systems-administration-procedure
 <br>
-9: 
+9: https://pro9.pnp.gov.ph/index.php/downloads/finish/7-ict-management/10-standard-operating-procedures-pnp-e-library-document-management-system/0
+<br>
+10:

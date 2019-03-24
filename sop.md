@@ -46,3 +46,5 @@ https://www.sopcenter.com/index.php/downloads/sop-center-sops-sogs/1-0-managemen
 https://bizfluent.com/list-6893416-standard-operating-procedures-department.html
 <br>
 19: https://procurement.osce.org/file/176296/download?token=74dkANHH
+<br>
+20

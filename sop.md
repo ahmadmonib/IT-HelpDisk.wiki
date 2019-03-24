@@ -32,4 +32,5 @@ http://www.iwar.org.uk/comsec/resources/fasp/pbs-securityhandbook.doc
 ***backup
 http://meta-x.com/sop/sop_backup_recovery_1.doc
 <br>
-14:
+14:examples #####
+https://www.empa.ch/documents/56101/249866/10.pdf/c8801993-3e48-4b53-945c-0eec6e422207

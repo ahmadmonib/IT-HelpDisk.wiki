@@ -41,4 +41,6 @@ https://www.sopcenter.com/index.php/downloads/sop-center-sops-sogs/1-0-managemen
 16: https://www.utm.edu/departments/its/_pdfs/InformationTechnologyServicesStandardOperatingProcedures-OverallOperations2010_version1.3.pdf
 <br>
 17: https://www.serc.ac.uk/FileBrowser/File?fileName=Policies%2FICT%20Systems%20and%20Services%20SOP.pdf
-
+<br>
+18: 
+https://bizfluent.com/list-6893416-standard-operating-procedures-department.html

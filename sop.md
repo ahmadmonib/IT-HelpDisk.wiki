@@ -34,3 +34,7 @@ http://meta-x.com/sop/sop_backup_recovery_1.doc
 <br>
 14:examples #####
 https://www.empa.ch/documents/56101/249866/10.pdf/c8801993-3e48-4b53-945c-0eec6e422207
+<br>
+15: templates sop
+https://www.sopcenter.com/index.php/downloads/sop-center-sops-sogs/1-0-management-and-administration-1/1-1-general-administration
+

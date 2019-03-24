@@ -1,7 +1,7 @@
 sop
 <br>
 1 : https://www.getting-in.com/personal_statement/information-technology-personal-statement/
-<br>
+<br> priverty #####
 2: https://www.lagunapueblo-nsn.gov/uploads/files/IT%20SOP%20July%202013.pdf 
 <br>
 3: https://www.bizmanualz.com/business-procedures/it-procedures/it-systems-administration-procedure
